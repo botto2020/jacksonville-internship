@@ -67,3 +67,4 @@ exports.handler = async (event) => {
     return reply(502, { success: false });
   }
 };
+
